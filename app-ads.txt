@@ -1455,3 +1455,11 @@ zmaticoo.com,5135063,RESELLER
 zmaticoo.com,5135224,RESELLER
 zmaticoo.com,5135302,RESELLER
 zoomd.com,88478941,RESELLER
+appnexus.com, 15670, RESELLER
+eskimi.com, 2020000810, RESELLER
+lijit.com, 502284, RESELLER
+rubiconproject.com, 26250, RESELLER
+shortiz.tv, SHTZ1000010, RESELLER
+smaato.com, 1100060672, RESELLER, 07bcf65f187117b4
+smartadserver.com, 4998, RESELLER
+video.unrulymedia.com, 107383778, RESELLER
