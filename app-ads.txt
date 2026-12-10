@@ -1474,3 +1474,8 @@ openx.com,564972066,RESELLER,6a698e2ec38604c6
 themediagrid.com,WS2D8N,RESELLER,9fac4a4a87c2a44f
 thunder-monetize.com,8888198173,RESELLER
 triplelift.com,14740,RESELLER,6c33edb13117fd86
+admixer.net, 6453e352-f022-471f-ae8e-e1ff54183704, RESELLER
+adsinteractive.com, 39993, RESELLER
+inmobi.com, 61d733c3779d43e590c51c8bc078e10c, RESELLER, 83e75a7ae333ca9d
+lijit.com, 380632, RESELLER, fafdf38b16bf6b2b
+video.unrulymedia.com, 827123801, RESELLER
